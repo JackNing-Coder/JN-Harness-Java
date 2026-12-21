@@ -1,0 +1,31 @@
+spring:
+  application:
+    name: jn-harness
+  profiles:
+    active: local
+  jackson:
+    default-property-inclusion: non_null
+
+server:
+  port: 8080
+
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health,info,metrics
+  endpoint:
+    health:
+      show-details: always
+
+harness:
+  console:
+    service-token: ${HARNESS_SERVICE_TOKEN:}
+    allowed-origins: ${HARNESS_CONSOLE_ALLOWED_ORIGINS:http://localhost:5173,http://127.0.0.1:5173}
+    demo-tenant: ${HARNESS_CONSOLE_DEMO_TENANT:demo-tenant}
+    model-config-file: ${HARNESS_CONSOLE_MODEL_CONFIG_FILE:${java.io.tmpdir}/jn-harness-local/console-model-configs.json}
+    llm-mode-file: ${HARNESS_CONSOLE_LLM_MODE_FILE:${java.io.tmpdir}/jn-harness-local/console-llm-mode.json}
+
+logging:
+  pattern:
+    level: "%5p [trace_id=%X{trace_id:-} tenant_id=%X{tenant_id:-}]"

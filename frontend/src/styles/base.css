@@ -1,0 +1,63 @@
+/* 全局基础样式：系统字体栈，不引用任何外部字体、图标或 CDN 资源。 */
+:root {
+  --harness-font-sans: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC',
+    'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'Helvetica Neue', Arial, sans-serif;
+  --harness-font-mono: ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono',
+    'Courier New', monospace;
+  --harness-bg: #f5f7fa;
+  --harness-surface: #ffffff;
+  --harness-border: #d9dee7;
+  --harness-text: #1f2430;
+  --harness-text-muted: #5c6678;
+  --harness-primary: #2563eb;
+  --harness-success: #16a34a;
+  --harness-warning: #d97706;
+  --harness-danger: #dc2626;
+  --harness-radius: 8px;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#app {
+  margin: 0;
+  padding: 0;
+  min-height: 100%;
+}
+
+body {
+  font-family: var(--harness-font-sans);
+  font-size: 14px;
+  line-height: 1.6;
+  color: var(--harness-text);
+  background: var(--harness-bg);
+  -webkit-font-smoothing: antialiased;
+}
+
+code,
+pre,
+.harness-mono {
+  font-family: var(--harness-font-mono);
+}
+
+button,
+input,
+select,
+textarea {
+  font-family: inherit;
+  font-size: inherit;
+}
+
+a {
+  color: var(--harness-primary);
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}

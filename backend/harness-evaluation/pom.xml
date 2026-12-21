@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xmlns="http://maven.apache.org/POM/4.0.0"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 https://maven.apache.org/xsd/maven-4.0.0.xsd">
+    <modelVersion>4.0.0</modelVersion>
+    <parent>
+        <groupId>com.jn.harness</groupId>
+        <artifactId>jn-harness-java</artifactId>
+        <version>1.0.0-SNAPSHOT</version>
+    </parent>
+    <artifactId>harness-evaluation</artifactId>
+    <name>harness-evaluation</name>
+    <description>L3 质量评测：数据集版本化、RAG/Agent 二层评测、指标计算、报告门禁与回归触发</description>
+
+    <dependencies>
+        <dependency>
+            <groupId>com.jn.harness</groupId>
+            <artifactId>harness-common</artifactId>
+        </dependency>
+        <dependency>
+            <groupId>com.jn.harness</groupId>
+            <artifactId>harness-infrastructure</artifactId>
+        </dependency>
+        <dependency>
+            <groupId>com.jn.harness</groupId>
+            <artifactId>harness-observability</artifactId>
+        </dependency>
+        <dependency>
+            <groupId>org.springframework.boot</groupId>
+            <artifactId>spring-boot-starter-test</artifactId>
+            <scope>test</scope>
+        </dependency>
+    </dependencies>
+</project>

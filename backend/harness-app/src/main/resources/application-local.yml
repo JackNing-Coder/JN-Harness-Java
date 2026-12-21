@@ -1,0 +1,31 @@
+spring:
+  datasource:
+    url: jdbc:h2:mem:harness;MODE=MySQL;DATABASE_TO_LOWER=TRUE;DB_CLOSE_DELAY=-1
+    driver-class-name: org.h2.Driver
+    username: sa
+    password:
+  sql:
+    init:
+      mode: always
+      schema-locations: classpath:db/migration/V1__init.sql
+
+harness:
+  env: local
+  storage:
+    local-dir: ${java.io.tmpdir}/jn-harness-local
+    queue-dir: ${java.io.tmpdir}/jn-harness-local/queues
+  sandbox:
+    mode: local
+  llm:
+    mode: stub
+    semantic-cache-threshold: 0.90
+    agent:
+      max-tokens: 4096
+      temperature: 0.7
+  evaluation:
+    async: true
+  protocol:
+    mcp-timeout-ms: 5000
+    a2a-timeout-ms: 240000
+    agui-timeout-ms: 5000
+    approval-wait-timeout-ms: 30000

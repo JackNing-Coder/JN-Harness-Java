@@ -1,0 +1,27 @@
+# ===== 构建产物 =====
+target/
+dist/
+node_modules/
+
+# ===== IDE 与系统文件 =====
+.idea/
+*.iml
+.vscode/
+.DS_Store
+Thumbs.db
+
+# ===== 日志与临时文件 =====
+*.log
+.tmp*/
+
+# ===== 本地环境变量（frontend/.gitignore 已覆盖，这里兜底） =====
+.env
+.env.local
+*.local
+
+# ===== 本地文档：仅上传根目录 README.md 与 frontend/README.md =====
+/Analysis.md
+/Core.md
+/TestReport.md
+/interview.md
+/interview.pdf
